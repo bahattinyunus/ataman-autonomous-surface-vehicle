@@ -2,9 +2,6 @@
 
 # ⚓ ATAMAN
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ### *Mavi Vatan'ın Öncü Otonom İnsansız Deniz Aracı (İDA)*
 
 <br/>
